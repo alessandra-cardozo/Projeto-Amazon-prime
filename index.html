@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amazon Prime Clone estilo Netflix</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- o defer garante que o JS só seja executado após o DOM estar carregado -->
+  <script src="filmes.js" defer></script>
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="logo-area">
+      <img src="images/logo.png" alt="Amazon Prime Logo" class="logo" />
+
+      <nav aria-label="Menu principal">
+        <a href="#" class="nav-link">Início</a>
+        <a href="#" class="nav-link" data-action="movies">Filmes</a>
+        <a href="#" class="nav-link" data-action="series">Séries</a>
+        <a href="#" class="nav-link" data-genre="27">Terror</a>
+        <a href="#" class="nav-link" data-genre="35">Comédia</a>
+        <a href="#" class="nav-link" data-genre="28">Ação</a>
+        <a href="#" class="nav-link">Minha Lista</a>
+      </nav>
+
+      <div id="status" aria-live="polite" class="visually-hidden"></div>
+    </div>
+
+    <!-- formulário para permitir envio com Enter -->
+    <form class="search-area" id="searchForm">
+      <input
+        id="searchInput"
+        type="text"
+        placeholder="Buscar filmes e séries..."
+        aria-label="Buscar"
+      />
+      <button id="searchBtn" type="submit">Buscar</button>
+    </form>
+  </header>
+
+  <!-- GRID DE FILMES -->
+  <main>
+    <section id="content" class="grid" aria-label="Filmes e séries">
+      <!-- cards preenchidos via JavaScript -->
+    </section>
+  </main>
+
+  <!-- MODAL TRAILER -->
+  <div class="modal" id="modal">
+    <div class="modal-content">
+      <span id="closeModal">&times;</span>
+      <div id="videoContainer">
+        <iframe src="" frameborder="0" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
+      
